@@ -1,0 +1,575 @@
+- instalado node y npm
+
+- creadas carpeta proyectreact y dentro de ella carpeta frontend y backend
+
+27.45
+
+- instale material icon a visual studio code
+
+
+28.06
+
+--> selecciono la carpeta frontend, arriba en el menu principal clic en los tres puntos y voy a la parte de terminal y clic en new terminal 
+
+
+luego coloco en la terminal comando pwd para ver donde estoy paradom, en este caso en proyectreact 
+
+
+ahora voy a ir a la carpeta frontend para eso cd frontend y enter
+
+28.51
+
+
+ahora vamos a la pagina oficial de vite 
+
+
+https://vite.dev/
+
+clic en get started
+
+
+copio el siguiente comando que voy a colocar en la terminal del visual studio code, situado dentro de la carpeta frontend
+
+
+npm create vite@latest
+
+y le agrego ./ quedando:
+
+npm create vite@latest ./
+
+
+
+--> me pregunta si procedo y le doy que si 
+
+
+al final seleccione react y despues javascript como variant
+
+
+
+
+31.15
+
+
+
+
+me dio error:
+
+Need to install the following packages:
+  create-vite@9.0.3
+Ok to proceed? (y) y
+npm WARN EBADENGINE Unsupported engine {
+npm WARN EBADENGINE   package: 'create-vite@9.0.3',
+npm WARN EBADENGINE   required: { node: '^20.19.0 || >=22.12.0' },
+npm WARN EBADENGINE   current: { node: 'v18.19.1', npm: '9.2.0' }
+npm WARN EBADENGINE }
+
+
+
+
+--> ahora voy a actualizar nodejs en la terminal 
+
+comandos:
+
+sudo npm install -g n
+
+
+y despues
+
+
+sudo n lts
+
+
+ahi se actualiza el node
+
+
+para comprobar vamos a una nueva pestaña o terminal y coloco comando node --version y puedo  verificar
+
+ahora tengo la 24.14.1
+
+y ahora tengo la ultima version en teoria npm la 11.11.0
+
+luego tengo que seleccionar que framework
+
+
+selecciono react y luego javascript  + swc
+
+
+me muevo con las flechas del teclado
+
+
+29.45
+
+
+ahora no me aparece la variant JavaScript + SWC
+
+
+comandos supuestos para instalar 
+
+
+npm i -D @swc/cli @swc/core
+
+
+npx swc ./file.js
+
+
+
+
+
+--------------- 29.16
+
+retomando luego del comando en la terminal de visual studio code 
+
+npm create vite@latest ./
+
+
+para ver en el navegador la direccion es localhost:5173
+
+
+
+decia npm install 
+npm run dev
+
+
+
+--> en lugar de npm install podemos usar npm i
+
+
+podemos usar luego de esto para ejectar el npm run dev
+
+
+31.37
+
+y luego podemos colocar en el navegador lo direccion localhost:5173
+
+
+y podemos ver como carga...
+
+
+
+lo que muestra esta dentro de la carpeta source tanto App.css ccomo index.css 
+
+ 
+
+
+--> Ahora vamos a limpiar un poco, como lo haremos? 32.28
+
+
+
+vamos a App.jsx
+
+
+vamos a instalar una extension al visual studio code
+
+es7 + react/redux/react_native
+
+
+luego de haberlo instalado vamos a ir a 
+
+
+
+podemos ver que luego si nos sale el shortcut al colocar rafce
+
+
+import React from 'react'
+
+const App  = () => {
+  return (
+    <div>App</div>
+  )
+}
+
+export default App
+
+
+(ese lo escribi yo, pero el que genera es el siguiente)
+
+
+
+import React from 'react'
+
+const App = () => {
+  return (
+    <div>
+      
+    </div>
+  )
+}
+
+export default App
+
+
+
+
+le voy agregar entre los div App, quedando:
+
+
+import React from 'react'
+
+const App = () => {
+  return (
+    <div>
+      App
+    </div>
+  )
+}
+
+export default App
+
+
+
+
+
+
+--> tambien para el formato vamos a instalar la extension prettier en el visual studio code, ya es un formateador de codigo 
+
+otra extension sera tailwind css intellisense
+
+
+34.32
+
+
+tambien thunder client 
+
+
+35.07
+
+--> luego de instalar esas extensiones vamos de nuevo a source->App-jsx
+
+y para el autocompletado de las etiquetas vamos a instalar la extension auto rename tag
+
+
+35.29
+
+
+
+bien, ahora vamos a guardar e ir al navegador luego de la limpieza que hemos realizado 
+
+
+
+35.48
+
+
+
+
+bien ahora vamos a eliminar el archivo App.css de source, borramos el contenido de index.css, quedaria App.jsx, index.css vacio y main.jsx como estaba..
+
+
+36.18
+
+
+ahora vamos a source->assets 
+
+dentro yo tengo: hero.png, react.svg y vite.svg 
+
+el lo que tiene es solamente react.svg
+
+
+y no hace nada ahi....no hace falta freirlo o eliminarlo diria el
+
+
+ya hemos hecho limpieza ahora vamos al archivo App.jsx
+
+
+
+
+--> 37.01
+
+
+abro el navegador y voy a buscar tailwindcss vite, ya lo vamos a instalar
+
+https://v3.tailwindcss.com/docs/guides/vite
+
+con el figuraba la version 3.4.13 y a mi me figura la 3.4.17
+
+
+pasos:
+
+1- crea tu proyecto eso ya lo hicimos 
+
+
+
+2- despues de completarlo el paso anterior, installamos tailwind css
+
+comandos:
+
+
+
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
+
+
+una vez que se instale se va a generar el archivo tailwind.config.js y el archivo postcss.config.js
+
+
+
+--> vamos a la terminal del visual studio code y colocamos:
+
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
+
+
+y le damos enter, luego de instalar podremos ver los dos archivos generados que mencionamos 
+
+
+38.25
+
+bueno podemos mirar que ahora tenemos el archivo tailwind.config.js
+
+
+
+
+y tambein el archivo postcss.config,js
+
+
+
+
+3- despues de eso pasamos a configurar las rutas de su plantilla
+
+
+debemos agregar las rutas a todos los archivos de plantilla en su tailwind.config.js
+
+
+
+por ejemplo:
+
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+
+
+
+--> 38.58
+
+
+podemos con ese codigo de la pagina de tailwind copiarlo y luego lo vamos a pegar reemplazando el codigo del archivo de frontend-> tailwind.config,js
+
+
+
+4- añadir las directivas de tailwind a su CSS
+
+
+
+Añadir el @tailwindDirectivas para cada una de las capas de Tailwind a su ./src/index.cssArchivo.
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+este codigo lo copiamos y lo agregamos dentro del archivo frontend->source->index.css quedando:
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+guardamos 
+
+
+39.23
+
+
+5- inicia tu proceso de compilacion 
+
+ejecute npm run dev en la terminal
+
+ 
+
+
+nota: antes de eso vamos al paso 6
+
+
+
+6 comenzamos a usar tailwind en nuestro proyecto
+
+Comienza a usar las clases de utilidad de Tailwind para diseñar tu contenido.
+
+
+ <h1 className="text-3xl font-bold underline">
+      Hello world!
+    </h1>
+
+
+copio ese codigo y lo voy a usar en el archivo frontend->source->App.jsx
+
+quedando el codigo del archivo:
+
+
+import React from 'react'
+
+const App = () => {
+  return  <h1 className="text-3xl font-bold underline">Hello world!</h1>
+}
+
+export default App
+
+
+
+voy a modificar el h1 agregando una clase llamada text-red-500, quedando el return:
+
+
+return  <h1 className="text-3xl font-bold underline text-red-500">Hello world!</h1>
+
+
+y vamos agregar una extension al visual studio code tailwind css intellisense es de  Tailwind Labs tailwindcss.com
+
+
+40.43
+
+
+
+ahora vamos al navegador y actualizo...
+
+
+
+ahora podemos ver que ahora aparece la palabra Hello world!
+
+
+pero podemos ver que la ultima clase que aplicamos no esta aplicada....
+
+
+ 41.09
+
+que vamos hacer??
+
+lo que haremos es vamos a terminar la ejecucion con ctrl+c o ctrl+z
+
+y vamos a compilar de nuevo npm run dev
+
+
+
+vamos luego al navegador y ahora vemos que el texto ha cambiado y aparece subrayado y color rojo
+
+
+
+
+41.32
+
+
+bien, es decir que lo que hicimos basicamente fue exportar, ademas de eso instalamos tailwind, la instalacion esta Cess tambien completa.
+
+
+Entonces,  ¿ Que queremos ahora mismo?
+
+ 
+
+ahora vamos a crear un repo en github de nuestra pagina....tengo que ver cual es la clave de mi cuenta con devgenomade@gmail.com 
+
+
+
+
+
+https://github.com/login
+
+
+
+ 42.11
+
+
+
+
+use la cuenta dev.genomade@gmail.com
+
+
+
+
+una vez logeado voy a ir a nuevo repositorio 
+
+nombre del repo News article Application Tutorial
+
+
+
+
+publico
+
+
+y le doy crear 
+
+
+
+
+
+
+que hacemos ahora?
+
+
+ 
+si entramos en nuestra terminal, entonces la terminal 
+
+
+
+
+
+vamos a ir a una nueva terminal en el visual studio code 43.03
+
+nos situamos, en mi caso, proyectoreact y coloco el comando:
+
+
+git init 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+33.51
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
